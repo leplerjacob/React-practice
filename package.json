@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
-    "@babel/core": "7.10.3",
+    "@babel/core": "7.29.6",
     "react": "16.13.1",
     "react-dom": "16.13.1"
   },
